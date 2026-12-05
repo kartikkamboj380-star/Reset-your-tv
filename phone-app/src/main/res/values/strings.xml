@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_app_name">TV Bridge Controller</string>
+    <string name="phone_subtitle">Secure Local TV Diagnostics &amp; Reset Controller</string>
+    <string name="reset_not_supported">Factory Reset Not Supported</string>
+</resources>

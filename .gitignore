@@ -1,0 +1,18 @@
+# Gradle & Android Studio build outputs
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+.cxx/
+captures/
+.externalNativeBuild/
+
+# Local private signing overrides (never commit production secrets)
+keystore.properties
+keystore/*.local.jks
+keystore/*.local.p12
+
+# OS metadata
+.DS_Store
+Thumbs.db

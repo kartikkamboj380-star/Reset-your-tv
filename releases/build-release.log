@@ -1,0 +1,150 @@
+======================================================================
+ TV Reset Bridge — Production Release APK Build & Verification
+ Timestamp (UTC): 2026-12-05T12:33:15Z
+======================================================================
+Java      : openjdk version "21.0.8" 2025-07-15 LTS
+Kotlin    : info: kotlinc-jvm 1.9.25 (JRE 21.0.8+9-LTS)
+AAPT2     : Android Asset Packaging Tool (aapt) 2.20-15009934
+R8        : R8 8.2.4-benzo (build 002e59345955d89881b7ccf73a171e20ad52deb9 from benzorom)
+Apksigner : 0.9
+Platform  : android-34 (minSdk=24, targetSdk=34)
+
+----------------------------------------------------------------------
+[Step 0/4] Executing Automated Test Suite...
+----------------------------------------------------------------------
+============================================================
+ TV Reset Bridge — Automated JVM Unit & Integration Suite
+============================================================
+Java Runtime : openjdk version "21.0.8" 2025-07-15 LTS
+Kotlin       : info: kotlinc-jvm 1.9.25 (JRE 21.0.8+9-LTS)
+[1/4] Compiling :shared-core main & test sources...
+[2/4] Compiling :tv-app main & test sources...
+[3/4] Compiling :phone-app main & test sources...
+[4/4] Running JUnit 4 test suites across all 3 modules...
+JUnit version 4.12
+...............
+Time: 1.756
+
+OK (15 tests)
+
+============================================================
+ ALL AUTOMATED TESTS PASSED SUCCESSFULLY
+============================================================
+
+----------------------------------------------------------------------
+[Step 1/4] Compiling :shared-core module...
+----------------------------------------------------------------------
+Built shared-core.jar (156964 bytes)
+
+----------------------------------------------------------------------
+Building tv-app (com.tvresetbridge.tv) -> /home/user/Reset-your-tv/releases/tv-reset-bridge-tv-release.apk
+----------------------------------------------------------------------
+[ResourceShrinker] Verified resources in tv-app: 0 unused file resource(s) stripped.
+Warning: Resource 'META-INF/MANIFEST.MF' already exists.
+Warning: Resource 'META-INF/MANIFEST.MF' already exists.
+[R8] Generated DEX files:
+-rw-r--r-- 1 user user 140K Dec  5 12:35 /tmp/tvbridge-release.YrRXZC/tv-app/dex/classes.dex
+[Zipalign] 4-byte alignment verified.
+[Apksigner] Verifying /home/user/Reset-your-tv/releases/tv-reset-bridge-tv-release.apk:
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=TV Reset Bridge Release, OU=Android Systems Engineering, O=TVResetBridge, L=Singapore, ST=SG, C=SG
+Signer #1 certificate SHA-256 digest: 96a1d4380ccbff5bf7cbe754456f3b127f1a574ac5f03cf0cda1eb158ec2bdd7
+Signer #1 certificate SHA-1 digest: 0aac92884f997e9197f67aa65696db7379793674
+Signer #1 certificate MD5 digest: 29a390e8a56dc1273bda02da2f11aade
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: c70ab12526aef6048ac4a7f920a8f799057d8a4bc6e95fd659badefcc25b14be
+Signer #1 public key SHA-1 digest: cf9da68cb51a6ad27debafc6b84fe1698ff0fac9
+Signer #1 public key MD5 digest: 0b8981333c13460f543a8ce52c7100f2
+[AAPT2 Badging] Package summary for /home/user/Reset-your-tv/releases/tv-reset-bridge-tv-release.apk:
+package: name='com.tvresetbridge.tv' versionCode='100' versionName='1.0.0' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+minSdkVersion:'24'
+targetSdkVersion:'34'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.ACCESS_WIFI_STATE'
+uses-permission: name='android.permission.CHANGE_WIFI_MULTICAST_STATE'
+uses-permission: name='android.permission.KILL_BACKGROUND_PROCESSES'
+uses-permission: name='android.permission.REQUEST_DELETE_PACKAGES'
+uses-permission: name='android.permission.QUERY_ALL_PACKAGES'
+uses-permission: name='android.permission.PACKAGE_USAGE_STATS'
+uses-permission: name='android.permission.MASTER_CLEAR'
+uses-permission: name='android.permission.RECOVERY'
+uses-permission: name='android.permission.REBOOT'
+application-label:'TV Reset Bridge'
+application-icon-160:'res/drawable/ic_launcher.xml'
+application: label='TV Reset Bridge' icon='res/drawable/ic_launcher.xml' banner='res/drawable/tv_banner.xml'
+launchable-activity: name='com.tvresetbridge.tv.ui.MainActivity'  label='' icon=''
+[APK Size] /home/user/Reset-your-tv/releases/tv-reset-bridge-tv-release.apk: 91305 bytes (89.17 KB / 0.087 MB)
+
+----------------------------------------------------------------------
+Building phone-app (com.tvresetbridge.phone) -> /home/user/Reset-your-tv/releases/tv-reset-bridge-phone-release.apk
+----------------------------------------------------------------------
+[ResourceShrinker] Verified resources in phone-app: 0 unused file resource(s) stripped.
+Warning: Resource 'META-INF/MANIFEST.MF' already exists.
+Warning: Resource 'META-INF/MANIFEST.MF' already exists.
+[R8] Generated DEX files:
+-rw-r--r-- 1 user user 100K Dec  5 12:35 /tmp/tvbridge-release.YrRXZC/phone-app/dex/classes.dex
+[Zipalign] 4-byte alignment verified.
+[Apksigner] Verifying /home/user/Reset-your-tv/releases/tv-reset-bridge-phone-release.apk:
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=TV Reset Bridge Release, OU=Android Systems Engineering, O=TVResetBridge, L=Singapore, ST=SG, C=SG
+Signer #1 certificate SHA-256 digest: 96a1d4380ccbff5bf7cbe754456f3b127f1a574ac5f03cf0cda1eb158ec2bdd7
+Signer #1 certificate SHA-1 digest: 0aac92884f997e9197f67aa65696db7379793674
+Signer #1 certificate MD5 digest: 29a390e8a56dc1273bda02da2f11aade
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: c70ab12526aef6048ac4a7f920a8f799057d8a4bc6e95fd659badefcc25b14be
+Signer #1 public key SHA-1 digest: cf9da68cb51a6ad27debafc6b84fe1698ff0fac9
+Signer #1 public key MD5 digest: 0b8981333c13460f543a8ce52c7100f2
+[AAPT2 Badging] Package summary for /home/user/Reset-your-tv/releases/tv-reset-bridge-phone-release.apk:
+package: name='com.tvresetbridge.phone' versionCode='100' versionName='1.0.0' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+minSdkVersion:'24'
+targetSdkVersion:'34'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.ACCESS_WIFI_STATE'
+uses-permission: name='android.permission.CHANGE_WIFI_MULTICAST_STATE'
+application-label:'TV Bridge Controller'
+application-icon-160:'res/drawable/ic_launcher_phone.xml'
+application: label='TV Bridge Controller' icon='res/drawable/ic_launcher_phone.xml'
+launchable-activity: name='com.tvresetbridge.phone.ui.PhoneMainActivity'  label='' icon=''
+feature-group: label=''
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+  uses-feature: name='android.hardware.wifi'
+  uses-implied-feature: name='android.hardware.wifi' reason='requested android.permission.ACCESS_WIFI_STATE permission, and requested android.permission.CHANGE_WIFI_MULTICAST_STATE permission'
+main
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+[APK Size] /home/user/Reset-your-tv/releases/tv-reset-bridge-phone-release.apk: 70786 bytes (69.13 KB / 0.068 MB)
+
+----------------------------------------------------------------------
+[Step 4/4] Generating SHA-256 Checksums...
+----------------------------------------------------------------------
+tv-reset-bridge-tv-release.apk: OK
+tv-reset-bridge-phone-release.apk: OK
+71464611aa37eb6b300878b4f6aa836641ac6b1ef5dbafeb7568065f099ec8bc  tv-reset-bridge-tv-release.apk
+b888c99e2844369daee7630223c5065bd86030eb68f69c66d07d4772b76fbe91  tv-reset-bridge-phone-release.apk
+
+======================================================================
+ RELEASE BUILD COMPLETED & VERIFIED SUCCESSFULLY
+======================================================================
+total 180K
+-rw-r--r-- 1 user user  197 Dec  5 12:35 SHA256SUMS.txt
+-rw-r--r-- 1 user user 8.5K Dec  5 12:35 build-release.log
+-rw-r--r-- 1 user user  70K Dec  5 12:35 tv-reset-bridge-phone-release.apk
+-rw-r--r-- 1 user user  90K Dec  5 12:35 tv-reset-bridge-tv-release.apk

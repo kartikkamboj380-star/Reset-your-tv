@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ph_bg">#080C14</color>
+    <color name="ph_surface">#111827</color>
+    <color name="ph_surface_elevated">#1A2438</color>
+    <color name="ph_border">#25334D</color>
+    <color name="ph_accent">#0EA5E9</color>
+    <color name="ph_accent_pressed">#0284C7</color>
+    <color name="ph_text_primary">#F8FAFC</color>
+    <color name="ph_text_secondary">#94A3B8</color>
+    <color name="ph_text_muted">#64748B</color>
+    <color name="ph_ok">#22C55E</color>
+    <color name="ph_warn">#F59E0B</color>
+    <color name="ph_danger">#EF4444</color>
+    <color name="ph_danger_bg">#3B1219</color>
+    <color name="ph_track">#1E293B</color>
+</resources>
