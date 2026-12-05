@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Reset Bridge</string>
+    <string name="device_admin_label">TV Reset Bridge Device Owner</string>
+    <string name="device_admin_description">Allows authorized factory reset ONLY when provisioned as Device Owner.</string>
+
+    <string name="tv_header_subtitle">Lightweight Local Diagnostic &amp; Reset Companion</string>
+    <string name="pairing_title">SECURE PAIRING CODE</string>
+    <string name="pairing_instruction">Open TV Reset Bridge Controller on your phone (same Wi-Fi) and enter this 6-digit code:</string>
+    <string name="btn_new_code">New Code</string>
+    <string name="btn_disconnect">Disconnect Phone</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_clean_cache">Clean Cache</string>
+    <string name="btn_reclaim_ram">Reclaim RAM</string>
+    <string name="btn_installed_apps">Installed Apps</string>
+    <string name="btn_diagnostics">Diagnostics</string>
+    <string name="btn_tv_settings">TV Settings</string>
+    <string name="btn_authorized_reset">Authorized Factory Reset</string>
+    <string name="reset_not_supported">Factory Reset Not Supported</string>
+    <string name="confirm_cancel">Cancel (Safe)</string>
+    <string name="confirm_proceed">Confirm &amp; Execute</string>
+</resources>

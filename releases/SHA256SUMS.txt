@@ -1,0 +1,2 @@
+71464611aa37eb6b300878b4f6aa836641ac6b1ef5dbafeb7568065f099ec8bc  tv-reset-bridge-tv-release.apk
+b888c99e2844369daee7630223c5065bd86030eb68f69c66d07d4772b76fbe91  tv-reset-bridge-phone-release.apk
