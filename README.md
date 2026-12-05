@@ -15,6 +15,9 @@ TV Reset Bridge is a native two-application Kotlin/Android system engineered for
 
 * Checksums file: [`releases/SHA256SUMS.txt`](releases/SHA256SUMS.txt)
 * Full build & verification log: [`releases/build-release.log`](releases/build-release.log)
+* **Direct One-Click APK Downloads (`main`):**
+  * [Download TV Companion APK (`tv-reset-bridge-tv-release.apk`)](https://github.com/kartikkamboj380-star/Reset-your-tv/raw/refs/heads/main/releases/tv-reset-bridge-tv-release.apk)
+  * [Download Phone Controller APK (`tv-reset-bridge-phone-release.apk`)](https://github.com/kartikkamboj380-star/Reset-your-tv/raw/refs/heads/main/releases/tv-reset-bridge-phone-release.apk)
 * Both release APKs are R8-minified, resource-shrunk, 4-byte `zipalign`-aligned (`resources.arsc` stored uncompressed for direct OS `mmap` on 512 MB RAM devices), and cryptographically signed (APK Signature Scheme v2 + v3).
 
 ---

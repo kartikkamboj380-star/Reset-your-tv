@@ -30,16 +30,22 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Configure optional CI signing keystore from GitHub Secrets
-        if: ${{ secrets.SIGNING_KEYSTORE_BASE64 != '' }}
         env:
           KEYSTORE_B64: ${{ secrets.SIGNING_KEYSTORE_BASE64 }}
+          KEYSTORE_PASS: ${{ secrets.SIGNING_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.SIGNING_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.SIGNING_KEY_PASSWORD }}
         run: |
-          mkdir -p "$RUNNER_TEMP/keystore"
-          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/keystore/ci-release.p12"
-          echo "TV_BRIDGE_KEYSTORE_PATH=$RUNNER_TEMP/keystore/ci-release.p12" >> "$GITHUB_ENV"
-          echo "TV_BRIDGE_KEYSTORE_PASSWORD=${{ secrets.SIGNING_KEYSTORE_PASSWORD }}" >> "$GITHUB_ENV"
-          echo "TV_BRIDGE_KEY_ALIAS=${{ secrets.SIGNING_KEY_ALIAS }}" >> "$GITHUB_ENV"
-          echo "TV_BRIDGE_KEY_PASSWORD=${{ secrets.SIGNING_KEY_PASSWORD }}" >> "$GITHUB_ENV"
+          if [ -n "$KEYSTORE_B64" ]; then
+            mkdir -p "$RUNNER_TEMP/keystore"
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/keystore/ci-release.p12"
+            echo "TV_BRIDGE_KEYSTORE_PATH=$RUNNER_TEMP/keystore/ci-release.p12" >> "$GITHUB_ENV"
+            echo "TV_BRIDGE_KEYSTORE_PASSWORD=$KEYSTORE_PASS" >> "$GITHUB_ENV"
+            echo "TV_BRIDGE_KEY_ALIAS=$KEY_ALIAS" >> "$GITHUB_ENV"
+            echo "TV_BRIDGE_KEY_PASSWORD=$KEY_PASS" >> "$GITHUB_ENV"
+          else
+            echo "Using repository evaluation keystore (no CI secret override configured)."
+          fi
 
       - name: Run unit & protocol security tests
         run: ./gradlew test --stacktrace
